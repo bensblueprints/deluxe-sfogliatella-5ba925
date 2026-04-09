@@ -1,0 +1,1 @@
+{"id":"/assets/index-c4nwi_96.js","path":"/assets/index-c4nwi_96.js","sha":"d062eef490794a3711725beef1d53807d4ea63c8","mime_type":"application/javascript","size":267742,"site_id":"8b3c23b5-6469-4e64-a121-e746bd9011e3","deploy_id":"686af3f09f1c718333bf7e28"}
